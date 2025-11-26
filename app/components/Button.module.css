@@ -1,0 +1,51 @@
+.button {
+    margin: 0.5rem 0.5rem;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+  }
+  
+  .button:hover {
+    transform: scale(1.05);
+  }
+  
+  .primary {
+    background-color: white;
+    color: black;
+  }
+  
+  .primary:hover {
+    background-color: #eee;
+  }
+  
+  .secondary {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid white;
+  }
+  
+  .secondary:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+  }
+  
+  .tertiary {
+    background-color: #8a2be2; /* Original purple from image */
+    color: white;
+  }
+  
+  .tertiary:hover {
+    background-color: #9932cc;
+  }
+
+  @media (min-width: 768px) {
+    .button {
+      margin: 0 0.5rem;
+      padding: 0.8rem 1.5rem;
+      font-size: 0.9rem;
+    }
+  }
+  

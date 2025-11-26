@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to bottom, #9370DB, #87CEEB); /* Lighter purple to a slightly darker blue */
+    color: white; /* Set global font color to white */
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .fadeIn {
+    animation: fadeIn 0.5s ease-in-out;
+  }
